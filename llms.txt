@@ -16,6 +16,7 @@
 - [Piggy Bank POS](https://www.thekishan.com/work/piggybank/): A point of sale for retailers, food service and service businesses on a portrait terminal: 23 modules, two commercial programs, and about 500 frames that reached development without a single redline.
 - [RemitChoice](https://www.thekishan.com/work/remitchoice/): The customer app for a remittance business with the licences in place and no product that could finish a first transfer: 328 screens, two identity walls taken down, and tracking the recipient can open without an account.
 - [Universell](https://www.thekishan.com/work/universell/): A platform that had outgrown its own interface: forty-five tools, 3,000 screens, one new library and a rollout nobody was forced into. Plus the till that runs on the same system, from a market stall to a supermarket lane.
+- [Roo](https://www.thekishan.com/work/roo/): A shortener for people who wire businesses together: eleven IA branches became three tabs, every paid add-on became a switch in one create form, and 360 screens shipped for desktop and mobile web.
 - [All work](https://www.thekishan.com/work/): Selected product design work across fintech, healthcare, e-commerce, logistics, media and construction tech.
 
 ## Writing
