@@ -17,11 +17,13 @@
 - [RemitChoice](https://www.thekishan.com/work/remitchoice/): The customer app for a remittance business with the licences in place and no product that could finish a first transfer: 328 screens, two identity walls taken down, and tracking the recipient can open without an account.
 - [Universell](https://www.thekishan.com/work/universell/): A platform that had outgrown its own interface: forty-five tools, 3,000 screens, one new library and a rollout nobody was forced into. Plus the till that runs on the same system, from a market stall to a supermarket lane.
 - [Roo](https://www.thekishan.com/work/roo/): A shortener for people who wire businesses together: eleven IA branches became three tabs, every paid add-on became a switch in one create form, and 360 screens shipped for desktop and mobile web.
+- [aShareX](https://www.thekishan.com/work/asharex/): A live auction where fractional investors pool their bids against collectors buying a whole asset. I led the auction, onboarding and settlement design.
 - [All work](https://www.thekishan.com/work/): Selected product design work across fintech, healthcare, e-commerce, logistics, media and construction tech.
 
 ## Writing
 
 - [Journal](https://www.thekishan.com/journal/): Notes on design systems, leading designers, and working with AI without losing the craft.
+- [Four prototypes, one week: how we rebuilt the Oodify UI with AI](https://www.thekishan.com/journal/four-prototypes-one-week/): Trying an idea became cheaper than arguing about it. What a four-person team learned shipping 257 commits in seven days, and the parts we kept for ourselves.
 - [Tokens are a contract, not a colour palette](https://www.thekishan.com/journal/tokens-are-a-contract/): What changed the engineers’ minds at SPH Media, and three rules for anyone starting a token system.
 - [The first 90 days as the only designer](https://www.thekishan.com/journal/first-90-days-only-designer/): What I would do again from my first three months at Novo, and the one thing I would skip.
 - [A form is a conversation, not a database](https://www.thekishan.com/journal/a-form-is-a-conversation/): Lessons from KYC at Novo that apply to any sign-up form that loses people.
