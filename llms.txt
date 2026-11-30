@@ -23,7 +23,7 @@
 ## Writing
 
 - [Journal](https://www.thekishan.com/journal/): Notes on design systems, leading designers, and working with AI without losing the craft.
-- [Four prototypes, one week: how we rebuilt the Oodify UI with AI](https://www.thekishan.com/journal/four-prototypes-one-week/): Trying an idea became cheaper than arguing about it. What a four-person team learned shipping 257 commits in seven days, and the parts we kept for ourselves.
+- [Four prototypes, one week: how we rebuilt the Oodify UI with AI](https://www.thekishan.com/journal/four-prototypes-one-week/): Trying an idea became cheaper than arguing about it. What a four-person team learned building a new app in seven days, and the parts we kept for ourselves.
 - [Tokens are a contract, not a colour palette](https://www.thekishan.com/journal/tokens-are-a-contract/): What changed the engineers’ minds at SPH Media, and three rules for anyone starting a token system.
 - [The first 90 days as the only designer](https://www.thekishan.com/journal/first-90-days-only-designer/): What I would do again from my first three months at Novo, and the one thing I would skip.
 - [A form is a conversation, not a database](https://www.thekishan.com/journal/a-form-is-a-conversation/): Lessons from KYC at Novo that apply to any sign-up form that loses people.
