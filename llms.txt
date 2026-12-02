@@ -20,6 +20,7 @@
 - [aShareX](https://www.thekishan.com/work/asharex/): A live auction where fractional investors pool their bids against collectors buying a whole asset. I led the auction, onboarding and settlement design.
 - [SCIEX](https://www.thekishan.com/work/sciex/): A science catalogue built for people who already know their problem. I led the information architecture, the numbered component system and the templates behind sciex.com.
 - [Playtime Planning](https://www.thekishan.com/work/playtime/): A catalogue of classes and camps that starts full. I led design on both sides of it: a parent app that remembers what families forget, and a provider app that turns a listing into a business tool. Under NDA.
+- [nXS](https://www.thekishan.com/work/nxs/): A four question interview that turns a one line idea into artwork on a t-shirt, and a credit economy designed into the interface instead of the fine print. 400+ screens on one token set, as the only designer.
 - [All work](https://www.thekishan.com/work/): Selected product design work across fintech, healthcare, e-commerce, logistics, media and construction tech.
 
 ## Writing
