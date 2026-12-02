@@ -19,6 +19,7 @@
 - [Roo](https://www.thekishan.com/work/roo/): A shortener for people who wire businesses together: eleven IA branches became three tabs, every paid add-on became a switch in one create form, and 360 screens shipped for desktop and mobile web.
 - [aShareX](https://www.thekishan.com/work/asharex/): A live auction where fractional investors pool their bids against collectors buying a whole asset. I led the auction, onboarding and settlement design.
 - [SCIEX](https://www.thekishan.com/work/sciex/): A science catalogue built for people who already know their problem. I led the information architecture, the numbered component system and the templates behind sciex.com.
+- [Playtime Planning](https://www.thekishan.com/work/playtime/): A catalogue of classes and camps that starts full. I led design on both sides of it: a parent app that remembers what families forget, and a provider app that turns a listing into a business tool. Under NDA.
 - [All work](https://www.thekishan.com/work/): Selected product design work across fintech, healthcare, e-commerce, logistics, media and construction tech.
 
 ## Writing
